@@ -1,0 +1,411 @@
+:root {
+    --primary:#0d6efd;
+    --dark:#211252f;
+    --body:#888;
+    --box-shadow:0 8px 22px rgba(0,0,0,0.1);
+}
+
+
+
+body{
+    line-height: 1.7;
+   
+    
+}
+h1,h2,h3,h4,h5,h6
+.dispaly-4 {
+    color:var(--dark);
+    font-weight: 700;
+
+
+}
+a{
+    color:var(--dark);
+    text-decoration: none;
+}
+.navbar .logo{
+    width: 160px;
+
+}
+.navbar{
+   box-shadow: var(--box-shadow);
+
+}
+.navbar .nav-link{
+    font-size: 14px;
+    font-weight: 700;
+}
+.btn{
+    padding: 14px 15px;
+    border-width:2px;
+    border-radius: 0;
+}
+.hero{
+    background-image: url(lucas-calloch-P-yzuyWFEIk-unsplash.jpg);
+    background-position:center ;
+    background-size: cover;
+    background-attachment: fixed;
+    position: relative;
+    z-index: 2;
+}
+.hero::after {
+content:--;
+width: 100%;
+height: 100%;
+position: absolute;
+top: 0;
+left: 0;
+background-color:rgba(89,22,55,1);
+
+z-index: -1;
+
+}
+section{
+    padding-top: 120px;
+    padding-bottom: 120px;
+
+}
+.card-effect{
+    box-shadow: var(--box-shadow);
+    background-color:rgb(6, 45, 63) ;
+    padding: 25px;
+    transition: all 0.35s ease;
+
+}
+.card-effect:hover{
+    box-shadow: none;
+    transform:translateY(5px) ;
+}
+.iconbox{
+    width: 54px;
+    height: 54px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--primary);
+    color: #fff;
+    font-size: 12px;
+    border: radius 100px; 
+    flex:none;
+}
+.service{
+    position: relative;
+    z-index: 2;
+    overflow: hidden;
+}
+.service::after{
+    content: '';
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: -100%;
+    left: 0;
+    background-color: var(--primary);
+    z-index: -1;
+    opacity: 0;
+    transition: all 0.4s ease;
+}
+
+.service:hover .iconbox{
+    background-color: #fff;
+    color: var(--primary);
+}
+.service:hover h5,
+.service:hover p {
+    color: #4b8999;
+
+
+}
+ .service:hover::after{
+    opacity: 1;
+    top: 0;
+    
+} 
+.col-img{
+    background-image: url(v2osk-JE01L3hB0GQ-unsplash.jpg);
+    background-position:center ;
+    background-size: cover;
+    min-height: 500px;
+
+    
+}
+img{
+    width: 100%;
+
+}
+.portfolio{
+    position: relative;
+    overflow: hidden;
+}
+ .portfolio .overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(89,21,51,0.8);
+    padding: 30px;
+    display: flex;
+    align-items:flex-end;
+    transition: all 0.4s ease;
+    opacity: 0;
+} 
+.portfolio img{
+    transition: all 0.4s ease;
+
+}
+.portfolio:hover .overlay{
+   opacity: 1;
+}
+.portfolio:hover img{
+    transform: scale(1.1);
+
+}
+.pricing i{
+      font-size: 2px;
+      color:var(--primary);
+}
+.pricing ul li{
+    margin-top:8px;
+
+}
+.team-member img{
+      width: 125px;
+      height: 125px;
+      border-radius: 100px;
+
+}
+.social-icon{
+    display: flex;
+    justify-content: center;
+
+}
+.social-icon a{
+    width: 34px;
+    height: 34px;
+    background-color: var(--primary);
+    border-radius: 2px solid var(--primary);
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 100px;
+    margin-left:5px ;
+    transition: all 0.4s ease;
+    border: 2px solid var(--primary);
+}
+.social-icon a:hover{
+    color: var(--primary);
+    background-color: transparent;
+    border-color:var(--primary);
+
+
+}
+form input.form-control{
+    height: 56px;
+    
+}
+form .form-control{
+    border: transparent;
+    border-radius: 0;
+    background-color: rgba(0,0,0,0.02);
+}
+.footer-top{
+    padding-bottom: 90px;
+    padding: 90px;
+    background-color: var(--dark);
+}
+.footer-top a{
+    color: var(--body);
+}
+.footer-top a:hover{
+    color:black
+}
+.footer-bottom{
+    background-color: #4b8999;
+    font-size: 20px;
+    
+
+}
+
+.iconbox {
+    width: 54px;
+    height: 54px;
+    background-color: #d8b5e9; /* optional background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 100px; /* optional rounded corners */
+    font-size: 30px; /* icon size */
+    color: #333; /* icon color */
+}
+.footer-icon {
+  display: inline-block;
+  margin-left: 12px;
+  color: #ffffff; /* White icons */
+  background-color: #333; /* Dark background circle */
+  padding: 10px;
+  border-radius: 50%;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  font-size: 16px;
+}
+
+.footer-icon:hover {
+  background-color: #0b8869; /* Bootstrap primary blue */
+  color: #fff;
+  transform: scale(1.1); /* Slight zoom effect */
+  box-shadow: 0 4px 10px rgba(0, 123, 255, 0.3);
+}
+.footer-bottom {
+  background-color: #1a1a1a;
+  color: #fff;
+}
+/* Footer Background */
+.footer-top {
+  background-color: #121212;
+  color: #e0e0e0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Footer Titles */
+.footer-title {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  color: #ffffff;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Footer Logo */
+.footer-logo {
+  max-width: 150px;
+}
+
+/* Description Text */
+.footer-description {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #bdbdbd;
+}
+
+/* Footer Links */
+.footer-link {
+  color: #bbbbbb;
+  text-decoration: none;
+  display: inline-block;
+  margin-bottom: 8px;
+  transition: color 0.3s ease;
+  font-size: 0.95rem;
+}
+
+.footer-link:hover {
+  color: #ffffff;
+}
+
+/* Contact Icons */
+.footer-contact li {
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+}
+
+.footer-contact i {
+  color: #007bff;
+}
+
+@media (max-width: 767px) {
+  .footer-title,
+  .footer-description,
+  .footer-link,
+  .footer-contact li {
+    text-align: center;
+  }
+}
+.footer-logo {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+ 
+   
+
+.animate-fade-slide {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeSlideUp 1s ease forwards;
+}
+
+
+@keyframes fadeSlideUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+.animate-fade-slide[style*="animation-delay"] {
+  animation-fill-mode: both;
+}
+
+  /* Animation Keyframes */
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+  /* Apply animation to heading */
+  #contact h1 {
+    animation: fadeInUp 1s ease-out forwards;
+    opacity: 0;
+    animation-delay: 0.3s;
+  }
+
+  /* Apply animation to each form element */
+  #contact form input,
+  #contact form textarea,
+  #contact form button {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 0.8s ease-out forwards;
+  }
+
+  #contact form input:nth-child(1) { animation-delay: 0.5s; }
+  #contact form input:nth-child(2) { animation-delay: 0.7s; }
+  #contact form input:nth-child(3) { animation-delay: 0.9s; }
+  #contact form textarea         { animation-delay: 1.1s; }
+  #contact form button          { animation-delay: 1.3s; }
+
+  /* Smooth fade-in for footer */
+  #contact footer {
+    animation: fadeIn 1.5s ease-out forwards;
+    opacity: 0;
+    animation-delay: 1.5s;
+  }
+
+
+
+
+
+
+
+
+
